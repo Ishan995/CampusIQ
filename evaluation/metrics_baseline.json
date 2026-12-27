@@ -1,0 +1,48 @@
+{
+  "tag": "baseline",
+  "computed_at": "2026-12-27T11:03:22.434839+00:00",
+  "results_file": "C:/Users/91750/Desktop/CampusIQ/evaluation/results_baseline.csv",
+  "baseline_configuration": {
+    "model": "qwen2.5:1.5b",
+    "temperature": 0.0,
+    "num_predict": 256,
+    "bm25_top_k": 3,
+    "chunk_size_words": 180,
+    "chunk_overlap_words": 30
+  },
+  "counts": {
+    "total_questions": 25,
+    "easy_questions": 10,
+    "hard_questions": 10,
+    "unanswerable_questions": 5,
+    "answered_responses": 17,
+    "graded_rows": 25,
+    "ungraded_rows": 0,
+    "error_count": 0,
+    "timeout_count": 0
+  },
+  "metrics": {
+    "overall_accuracy": 0.64,
+    "easy_accuracy": 0.9,
+    "hard_accuracy": 0.2,
+    "correct_abstention_rate": 1.0,
+    "hallucination_rate": 0.2,
+    "citation_accuracy_among_answered": 0.5882,
+    "mean_response_time_ms": 10533.56,
+    "median_response_time_ms": 10467.4,
+    "peak_python_rss_mb": 35.18,
+    "peak_ollama_rss_mb": 51.26,
+    "peak_combined_process_rss_mb": 84.76,
+    "peak_system_ram_used_mb": 7119.96,
+    "peak_system_ram_percent": 90.0,
+    "ram_measurement_method": "psutil process RSS (current Python process + running Ollama processes) and psutil.virtual_memory() total system RAM"
+  },
+  "metric_definitions": {
+    "overall_accuracy": "sum(correct == 1) / total_questions (blank grades count as 0)",
+    "easy_accuracy": "sum(correct == 1 for easy) / count(easy)",
+    "hard_accuracy": "sum(correct == 1 for hard) / count(hard)",
+    "correct_abstention_rate": "sum(correct == 1 for unanswerable) / count(unanswerable)",
+    "hallucination_rate": "sum(hallucinated == 1) / total_questions",
+    "citation_accuracy_among_answered": "sum(citation_correct == 1 for status == 'answered') / count(status == 'answered')"
+  }
+}

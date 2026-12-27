@@ -1,0 +1,52 @@
+{
+  "tag": "experiment3",
+  "computed_at": "2026-12-27T11:42:18.302612+00:00",
+  "results_file": "C:/Users/91750/Desktop/CampusIQ/evaluation/results_experiment3.csv",
+  "baseline_configuration": {
+    "model": "qwen2.5:1.5b",
+    "temperature": 0.0,
+    "num_predict": 256,
+    "retrieval_method": "hybrid",
+    "bm25_top_k": 5,
+    "chunk_size_words": 180,
+    "chunk_overlap_words": 30,
+    "embedding_model": "nomic-embed-text:latest",
+    "hybrid_candidate_k": 10,
+    "rrf_k": 60
+  },
+  "counts": {
+    "total_questions": 25,
+    "easy_questions": 10,
+    "hard_questions": 10,
+    "unanswerable_questions": 5,
+    "answered_responses": 13,
+    "graded_rows": 25,
+    "ungraded_rows": 0,
+    "error_count": 1,
+    "timeout_count": 0
+  },
+  "metrics": {
+    "overall_accuracy": 0.48,
+    "easy_accuracy": 0.6,
+    "hard_accuracy": 0.1,
+    "correct_abstention_rate": 1.0,
+    "hallucination_rate": 0.2,
+    "citation_accuracy_among_answered": 0.5385,
+    "mean_response_time_ms": 17251.3,
+    "median_response_time_ms": 15638.61,
+    "peak_python_rss_mb": 36.78,
+    "peak_ollama_rss_mb": 1474.1,
+    "peak_combined_process_rss_mb": 1503.06,
+    "peak_system_ram_used_mb": 7347.0,
+    "peak_system_ram_percent": 92.8,
+    "ram_measurement_method": "psutil process RSS (Python evaluation process + Ollama service/children + llama-server.exe runner, deduplicated by PID) and psutil.virtual_memory() total system RAM"
+  },
+  "metric_definitions": {
+    "overall_accuracy": "sum(correct == 1) / total_questions (blank grades count as 0)",
+    "easy_accuracy": "sum(correct == 1 for easy) / count(easy)",
+    "hard_accuracy": "sum(correct == 1 for hard) / count(hard)",
+    "correct_abstention_rate": "sum(correct == 1 for unanswerable) / count(unanswerable)",
+    "hallucination_rate": "sum(hallucinated == 1) / total_questions",
+    "citation_accuracy_among_answered": "sum(citation_correct == 1 for status == 'answered') / count(status == 'answered')"
+  }
+}

@@ -1,0 +1,26 @@
+question_id,difficulty,question,expected_answer,expected_pages
+Q01,easy,How many Basic Science credits are required in the AI and Data Science curriculum?,23 credits are required for Basic Science courses.,"15,17"
+Q02,easy,What is the course code for Discrete Mathematics?,PC201,"17,25,80"
+Q03,easy,In which semester is Applied AI taught?,Semester V (5th semester),"18,26,105"
+Q04,easy,How many credits is Engineering Economics worth?,2 credits,"16,98"
+Q05,easy,What is the purpose of open elective courses?,They are designed to widen a student's knowledge from other areas of engineering science or humanities by taking institute-wide courses offered in programs other than CSE (AI&DS).,19
+Q06,easy,How many credits are allocated to Basic Electrical Engineering?,5 credits,"17,25,41"
+Q07,easy,What is the course code for Introduction to Artificial Intelligence?,PC202,"18,26,92"
+Q08,easy,How many credits is the Independent Project worth?,1.5 credits,"19,26,99"
+Q09,easy,How many weeks does the mandatory student induction programme last?,3 weeks (three-week duration),"20,147"
+Q10,easy,How many credits are allocated to Humanities and Social Science courses?,15 credits,"15,16"
+Q11,hard,What is the combined number of credits allocated to Basic Science and Engineering Science courses?,"Basic Science (23) + Engineering Science (22) = 45 credits.","15,17"
+Q12,hard,Compare the number of credits allocated to professional electives and open electives. What is the difference?,"Professional Electives have 18 credits and Open Electives have 15 credits; the difference is 18 - 15 = 3 credits.","15,18,19"
+Q13,hard,What are the course codes and combined credits of Introduction to Artificial Intelligence and Machine Learning?,"Introduction to Artificial Intelligence is PC202 (3 credits) and Machine Learning is PC208 (3 credits); combined credits = 3 + 3 = 6 credits.","18,92,95"
+Q14,hard,In which semesters are Summer Internship I and Summer Internship II scheduled and how many credits do they carry together?,"Summer Internship I (EEC301) is in Semester V (1.5 credits) and Summer Internship II (EEC403) is in Semester VII (3 credits); combined credits = 1.5 + 3 = 4.5 credits.","19,26,27"
+Q15,hard,Compare the lecture and practical hours of Applied AI and Computer Networks.,"Applied AI (PC305) has 3 lecture hours and 3 practical hours per week, while Computer Networks (PC306) has 3 lecture hours and 2 practical hours per week (same lecture hours; Applied AI has 1 more practical hour).","18,105,116"
+Q16,hard,What is the combined credit value of Project I and Project II and in which semesters are they scheduled?,"Project I (EEC401) carries 3 credits in Semester VII and Project II (EEC402) carries 7 credits in Semester VIII; combined credits = 3 + 7 = 10 credits.","19,27,122,125"
+Q17,hard,How many of the six professional elective courses are scheduled during the final year and what is their combined credit value?,"4 of the 6 professional elective courses (PE-III and PE-IV in Semester VII, PE-V and PE-VI in Semester VIII) are in the final (4th) year; at 3 credits each, 4 x 3 = 12 credits.","18,19,27"
+Q18,hard,"A student has completed all Humanities, Basic Science and Engineering Science requirements. How many of the recommended total degree credits remain?","Recommended total = 163 credits; completed = 15 (Humanities) + 23 (Basic Science) + 22 (Engineering Science) = 60 credits; remaining = 163 - 60 = 103 credits.","15,16,17"
+Q19,hard,"Compare Statistical Analysis and Computing with Introduction to Data Analytics and Visualization in terms of semester, lecture hours, practical hours and credits.","Both Statistical Analysis and Computing (PC204) and Introduction to Data Analytics and Visualization (PC206) are identical across all four: Semester IV, 3 lecture hours, 2 practical hours, and 4 credits.","18,26,93,94"
+Q20,hard,"What is the combined credit value of the Independent Project, both summer internships and both final-year projects? Does it match the total credits allocated to this category?","1.5 (Independent Project) + 1.5 (Summer Internship I) + 3 (Project I) + 3 (Summer Internship II) + 7 (Project II) = 16 credits. Yes, this matches the 16 credits allocated to the EEC category.","15,19"
+Q21,unanswerable,What is the annual tuition fee for an international student enrolled in this programme?,insufficient_evidence,
+Q22,unanswerable,What was the average graduate placement salary for this programme in 2026?,insufficient_evidence,
+Q23,unanswerable,What is the minimum JEE Main percentile required for admission to this programme at a specific university?,insufficient_evidence,
+Q24,unanswerable,How many GPU servers are available in the university's AI laboratory?,insufficient_evidence,
+Q25,unanswerable,What is the official email address of the current Head of the AI and Data Science department?,insufficient_evidence,

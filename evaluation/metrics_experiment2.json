@@ -1,0 +1,48 @@
+{
+  "tag": "experiment2",
+  "computed_at": "2026-12-27T11:25:30.475398+00:00",
+  "results_file": "C:/Users/91750/Desktop/CampusIQ/evaluation/results_experiment2.csv",
+  "baseline_configuration": {
+    "model": "qwen2.5:1.5b",
+    "temperature": 0.0,
+    "num_predict": 256,
+    "bm25_top_k": 5,
+    "chunk_size_words": 180,
+    "chunk_overlap_words": 30
+  },
+  "counts": {
+    "total_questions": 25,
+    "easy_questions": 10,
+    "hard_questions": 10,
+    "unanswerable_questions": 5,
+    "answered_responses": 16,
+    "graded_rows": 25,
+    "ungraded_rows": 0,
+    "error_count": 0,
+    "timeout_count": 0
+  },
+  "metrics": {
+    "overall_accuracy": 0.68,
+    "easy_accuracy": 0.9,
+    "hard_accuracy": 0.3,
+    "correct_abstention_rate": 1.0,
+    "hallucination_rate": 0.16,
+    "citation_accuracy_among_answered": 0.75,
+    "mean_response_time_ms": 11423.34,
+    "median_response_time_ms": 11694.33,
+    "peak_python_rss_mb": 46.61,
+    "peak_ollama_rss_mb": 1611.39,
+    "peak_combined_process_rss_mb": 1642.62,
+    "peak_system_ram_used_mb": 7362.98,
+    "peak_system_ram_percent": 93.0,
+    "ram_measurement_method": "psutil process RSS (Python evaluation process + Ollama service/children + llama-server.exe runner, deduplicated by PID) and psutil.virtual_memory() total system RAM"
+  },
+  "metric_definitions": {
+    "overall_accuracy": "sum(correct == 1) / total_questions (blank grades count as 0)",
+    "easy_accuracy": "sum(correct == 1 for easy) / count(easy)",
+    "hard_accuracy": "sum(correct == 1 for hard) / count(hard)",
+    "correct_abstention_rate": "sum(correct == 1 for unanswerable) / count(unanswerable)",
+    "hallucination_rate": "sum(hallucinated == 1) / total_questions",
+    "citation_accuracy_among_answered": "sum(citation_correct == 1 for status == 'answered') / count(status == 'answered')"
+  }
+}

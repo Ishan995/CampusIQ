@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusIQ — Private On-Device Academic Intelligence</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="System and Document Information">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">CQ</div>
+        <div>
+          <h1 class="brand-title">CampusIQ</h1>
+          <p class="brand-subtitle">Private On-Device Academic Intelligence</p>
+        </div>
+      </div>
+
+      <section class="panel" aria-labelledby="health-heading">
+        <div class="panel-header">
+          <h2 id="health-heading" class="panel-title">Local Model Status</h2>
+          <span id="health-badge" class="status-pill status-neutral">Checking...</span>
+        </div>
+        <dl class="meta-list">
+          <div class="meta-row">
+            <dt>Engine</dt>
+            <dd id="health-url">—</dd>
+          </div>
+          <div class="meta-row">
+            <dt>Model</dt>
+            <dd id="health-model">—</dd>
+          </div>
+          <div class="meta-row">
+            <dt>Availability</dt>
+            <dd id="health-detail">Checking local Ollama service...</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="panel" aria-labelledby="doc-heading">
+        <div class="panel-header">
+          <h2 id="doc-heading" class="panel-title">Indexed Curriculum</h2>
+          <span id="doc-badge" class="status-pill status-neutral">Loading...</span>
+        </div>
+        <p class="doc-name" id="doc-title">AICTE Model Curriculum for AI &amp; Data Science (2021)</p>
+        <dl class="meta-list">
+          <div class="meta-row">
+            <dt>Source File</dt>
+            <dd id="doc-source">—</dd>
+          </div>
+          <div class="meta-row">
+            <dt>Pages</dt>
+            <dd id="doc-pages">—</dd>
+          </div>
+          <div class="meta-row">
+            <dt>Indexed Chunks</dt>
+            <dd id="doc-chunks">—</dd>
+          </div>
+        </dl>
+        <a
+          id="view-pdf-link"
+          class="btn btn-secondary btn-full"
+          href="/document/pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Source PDF
+        </a>
+      </section>
+
+      <section class="panel privacy-panel" aria-labelledby="privacy-heading">
+        <h2 id="privacy-heading" class="panel-title">On-Device Privacy</h2>
+        <p class="privacy-text">
+          All BM25 document retrieval and language model inference run 100% locally on this
+          machine. No questions, curriculum passages, or telemetry are sent to cloud AI APIs.
+        </p>
+      </section>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div>
+          <h2 class="topbar-title">Curriculum Question &amp; Answer</h2>
+          <p class="topbar-subtitle">
+            Answers are grounded strictly in retrieved passages with verifiable page citations.
+          </p>
+        </div>
+        <button id="clear-chat-btn" type="button" class="btn btn-ghost">
+          Clear Chat
+        </button>
+      </header>
+
+      <section class="suggestions" aria-label="Suggested example questions">
+        <span class="suggestions-label">Try asking:</span>
+        <div class="chip-group">
+          <button
+            type="button"
+            class="chip"
+            data-question="What is the course code for Machine Learning?"
+          >
+            Course code for Machine Learning?
+          </button>
+          <button
+            type="button"
+            class="chip"
+            data-question="What are the summer internship requirements?"
+          >
+            Summer internship requirements?
+          </button>
+          <button
+            type="button"
+            class="chip"
+            data-question="How many professional electives are required?"
+          >
+            Professional electives required?
+          </button>
+          <button
+            type="button"
+            class="chip"
+            data-question="What is the university hostel Wi-Fi password?"
+          >
+            Hostel Wi-Fi password? (Out-of-scope)
+          </button>
+        </div>
+      </section>
+
+      <section
+        id="chat-history"
+        class="chat-history"
+        aria-live="polite"
+        aria-label="Conversation history"
+      >
+        <div id="empty-state" class="empty-state">
+          <h3 class="empty-title">Ask a question about the AI &amp; Data Science curriculum</h3>
+          <p class="empty-text">
+            Select a suggested question above or type your own below. CampusIQ retrieves the
+            top matching passages using local BM25 search and generates a cited answer via
+            Qwen2.5 1.5B.
+          </p>
+        </div>
+      </section>
+
+      <div id="loading-indicator" class="loading-bar hidden" role="status" aria-live="polite">
+        <span class="spinner" aria-hidden="true"></span>
+        <span>Retrieving passages and generating local response&hellip;</span>
+      </div>
+
+      <div id="error-banner" class="error-banner hidden" role="alert"></div>
+
+      <form id="ask-form" class="composer" novalidate>
+        <label for="question-input" class="sr-only">Ask a curriculum question</label>
+        <input
+          id="question-input"
+          name="question"
+          type="text"
+          class="composer-input"
+          placeholder="Ask about courses, credits, electives, or internship rules..."
+          autocomplete="off"
+          required
+        />
+        <button id="send-btn" type="submit" class="btn btn-primary">
+          Send
+        </button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
